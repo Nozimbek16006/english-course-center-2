@@ -1,0 +1,16 @@
+.reading-task-container {
+  width: 100%;
+  height: 75vh;
+  margin-top: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+}
+.reading-iframe { width: 100%; height: 100%; border: none; }
+.result-screen { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 2rem; }
+.text-success { color: #10B981; }
+.score-text { font-size: 1.5rem; color: #0F172A; }
+.score-text strong { color: #38BDF8; font-size: 2rem; }
+.info-text { color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem; }
+.btn-retry { display: flex; align-items: center; gap: 0.5rem; background: #0F172A; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 6px; cursor: pointer; }
